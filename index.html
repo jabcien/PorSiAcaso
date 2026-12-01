@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mis Enlaces Guardados</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Mis Enlaces "Por Si Acaso"</h1>
+    <div class="actions">
+      <button id="exportBtn" type="button">Exportar JSON</button>
+      <label class="import-label">
+        Importar JSON
+        <input id="importInput" type="file" accept="application/json" hidden />
+      </label>
+    </div>
+  </header>
+
+  <main class="container">
+    <form id="linkForm" class="card form-grid">
+      <input id="titleInput" type="text" placeholder="Título (ej. Documentación JS)" required />
+      <input id="urlInput" type="url" placeholder="https://ejemplo.com" required />
+      <input id="categoryInput" type="text" placeholder="Categoría (ej. Dev, Estudio, Tools)" required />
+      <button type="submit">Guardar enlace</button>
+    </form>
+
+    <section class="toolbar">
+      <input id="searchInput" type="search" placeholder="Buscar por título, URL o categoría..." />
+      <div id="categoryFilters" class="filters"></div>
+    </section>
+
+    <section id="linksGrid" class="grid"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
